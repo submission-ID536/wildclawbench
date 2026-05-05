@@ -33,8 +33,7 @@ Most agent benchmarks test isolated capabilities — calling a function, parsing
 
 - **Real environment, not mocks.** Tasks run inside a live OpenClaw instance with real tools (browser, bash, file system, email, calendar).
 - **60 original tasks, built by hand.** Not adapted from existing benchmarks — each task was designed from scratch to stress-test real-world agent capabilities.
-- **Reproducible & isolated.** Each task runs in its own Docker container. Same image, same data, same grading code. Ground truth and grading scripts are injected only after the agent finishes — they are never visible during execution, eliminating data leakage. Scores are reproducible across machines.
-
+- **Reproducible & isolated.** Each task runs in its own Docker container. Same image, same data, same grading code. All necessary evaluation data and images are publicly hosted on [Hugging Face](https://huggingface.co/datasets/ID536/wildclawbench). Ground truth and grading scripts are injected only after the agent finishes — they are never visible during execution, eliminating data leakage. Scores are reproducible across machines.
 ---
 
 ## Tasks
